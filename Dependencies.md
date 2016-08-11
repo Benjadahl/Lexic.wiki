@@ -2,4 +2,4 @@ The GUI of the repository depends on the gi repository for python. It needs to i
 
 The GUI also depends on xlib for python, installed via:
 
-`sudo apt-get install python-xlib`
+`sudo apt-get install python3-xlib`
